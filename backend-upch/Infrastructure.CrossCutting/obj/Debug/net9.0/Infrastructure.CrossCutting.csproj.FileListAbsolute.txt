@@ -1,0 +1,12 @@
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\bin\Debug\net9.0\Infrastructure.CrossCutting.deps.json
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\bin\Debug\net9.0\Infrastructure.CrossCutting.dll
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\bin\Debug\net9.0\Infrastructure.CrossCutting.pdb
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\obj\Debug\net9.0\Infrastructure.CrossCutting.csproj.AssemblyReference.cache
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\obj\Debug\net9.0\Infrastructure.CrossCutting.GeneratedMSBuildEditorConfig.editorconfig
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\obj\Debug\net9.0\Infrastructure.CrossCutting.AssemblyInfoInputs.cache
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\obj\Debug\net9.0\Infrastructure.CrossCutting.AssemblyInfo.cs
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\obj\Debug\net9.0\Infrastructure.CrossCutting.csproj.CoreCompileInputs.cache
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\obj\Debug\net9.0\Infrastructure.CrossCutting.dll
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\obj\Debug\net9.0\refint\Infrastructure.CrossCutting.dll
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\obj\Debug\net9.0\Infrastructure.CrossCutting.pdb
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Infrastructure.CrossCutting\obj\Debug\net9.0\ref\Infrastructure.CrossCutting.dll

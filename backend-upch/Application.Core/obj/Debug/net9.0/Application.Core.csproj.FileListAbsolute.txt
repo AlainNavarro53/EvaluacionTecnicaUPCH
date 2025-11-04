@@ -1,0 +1,17 @@
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\bin\Debug\net9.0\Application.Core.deps.json
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\bin\Debug\net9.0\Application.Core.dll
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\bin\Debug\net9.0\Application.Core.pdb
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\bin\Debug\net9.0\Domain.MainModule.dll
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\bin\Debug\net9.0\Infrastructure.CrossCutting.dll
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\bin\Debug\net9.0\Domain.MainModule.pdb
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\bin\Debug\net9.0\Infrastructure.CrossCutting.pdb
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\obj\Debug\net9.0\Application.Core.csproj.AssemblyReference.cache
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\obj\Debug\net9.0\Application.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\obj\Debug\net9.0\Application.Core.AssemblyInfoInputs.cache
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\obj\Debug\net9.0\Application.Core.AssemblyInfo.cs
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\obj\Debug\net9.0\Application.Core.csproj.CoreCompileInputs.cache
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\obj\Debug\net9.0\Applicat.AE33B510.Up2Date
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\obj\Debug\net9.0\Application.Core.dll
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\obj\Debug\net9.0\refint\Application.Core.dll
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\obj\Debug\net9.0\Application.Core.pdb
+E:\Proyectos\Personal\Alain\React\FrontEnd-prueba-upch\backend-upch\Application.Core\obj\Debug\net9.0\ref\Application.Core.dll
